@@ -1,0 +1,34 @@
+.demo-section {
+  padding: 0 48px 64px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.demo-img-wrap {
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.demo-img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+.demo-caption {
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+  margin-top: 16px;
+}
+
+@media (max-width: 768px) {
+  .demo-section {
+    padding: 0 20px 40px;
+  }
+  .demo-img {
+    height: 280px;
+  }
+}

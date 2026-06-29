@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.dark {
+  background: #000;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.light {
+  background: #fff;
+  color: #000;
+  min-height: 100vh;
+}
+
+.light .navbar { background: #fff; border-bottom: 1px solid #eee; }
+.light .nav-logo { color: #000; }
+.light .nav-links a { color: #555; }
+.light .nav-links a:hover { color: #000; }
+.light .hero-title { color: #000; }
+.light .hero-desc { color: #555; }
+.light .feature-points li { color: #444; }
+.light .feature-points li strong { color: #000; }
+.light .pricing-card { background: #f5f5f5; border-color: #ddd; }
+.light .pricing-card h3 { color: #000; }
+.light .plan-price { color: #000; }
+.light .plan-features li { color: #444; }
+.light .footer { border-top: 1px solid #eee; }
+.light .footer-logo { color: #000; }
+.light .footer-links a { color: #555; }
+.light .social-btn { background: #f0f0f0; border-color: #ddd; }
+.light .social-icon { filter: none; }
+.light .theme-icon { filter: none; }
+.light .menu-icon { filter: none; }
